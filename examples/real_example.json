@@ -1,0 +1,133 @@
+{
+  "case_id": "real-demo-hirst-2012",
+  "status": "success",
+  "task": "extract",
+  "generated_at": "2026-11-29T00:00:00Z",
+  "sources": [
+    {
+      "id": "doi:10.2337/dc11-1465",
+      "type": "journal_article",
+      "title": "Quantifying the Effect of Metformin Treatment and Dose on Glycemic Control",
+      "authors": ["Hirst JA", "Farmer AJ", "Ali R", "Roberts NW", "Stevens RJ"],
+      "year": 2012,
+      "venue": "Diabetes Care",
+      "doi": "10.2337/dc11-1465",
+      "url": "https://diabetesjournals.org/care/article/35/2/446/38481",
+      "version": null,
+      "path": "Abstract of Diabetes Care 35(2):446–454"
+    }
+  ],
+  "nanopublications": [
+    {
+      "id": "np-0001",
+      "claim": {
+        "text": "Metformin monotherapy lowers HbA1c by 1.12% compared with placebo.",
+        "subject": {"label": "metformin", "type": "drug"},
+        "predicate": "decreases",
+        "object": {"label": "HbA1c", "type": "quantity", "value": 1.12, "unit": "%"},
+        "modality": "factual",
+        "negation": false,
+        "scope": "clinical",
+        "conditions": ["monotherapy", "type 2 diabetes"]
+      },
+      "evidence": [
+        {
+          "source_ref": "doi:10.2337/dc11-1465",
+          "quote": "Metformin monotherapy lowered HbA1c by 1.12% (95% CI 0.92–1.32; I2 = 80%) versus placebo",
+          "location": {"page": 446, "section": "Abstract", "paragraph": null, "figure": null, "table": null, "equation": null, "field": null},
+          "method": "meta-analysis of randomized controlled trials (MEDLINE, EMBASE, Cochrane Library; 1950–June 2010)",
+          "statistics": {"effect_size": "-1.12%", "p_value": null, "confidence_interval": "95% CI 0.92–1.32", "sample_size": "35 trials"},
+          "type": "direct",
+          "support": "supports",
+          "sufficiency": "sufficient"
+        }
+      ],
+      "method": "meta-analysis of randomized controlled trials",
+      "derived_from": "computed",
+      "confidence": 0.9,
+      "confidence_basis": "explicit",
+      "confidence_rationale": "直接引文，含效应量与 95% CI；来源、作者、年份、DOI 明确；定位到摘要首页，未回全文结果节。",
+      "source_refs": ["doi:10.2337/dc11-1465"]
+    },
+    {
+      "id": "np-0002",
+      "claim": {
+        "text": "Metformin added to oral therapy lowers HbA1c by 0.95% compared with placebo added to oral therapy.",
+        "subject": {"label": "metformin", "type": "drug"},
+        "predicate": "decreases",
+        "object": {"label": "HbA1c", "type": "quantity", "value": 0.95, "unit": "%"},
+        "modality": "factual",
+        "negation": false,
+        "scope": "clinical",
+        "conditions": ["add-on to oral therapy", "type 2 diabetes"]
+      },
+      "evidence": [
+        {
+          "source_ref": "doi:10.2337/dc11-1465",
+          "quote": "metformin added to oral therapy lowered HbA1c by 0.95% (0.77–1.13; I2 = 77%) versus placebo added to oral therapy",
+          "location": {"page": 446, "section": "Abstract", "paragraph": null, "figure": null, "table": null, "equation": null, "field": null},
+          "method": "meta-analysis of randomized controlled trials (MEDLINE, EMBASE, Cochrane Library; 1950–June 2010)",
+          "statistics": {"effect_size": "-0.95%", "p_value": null, "confidence_interval": "95% CI 0.77–1.13", "sample_size": null},
+          "type": "direct",
+          "support": "supports",
+          "sufficiency": "sufficient"
+        }
+      ],
+      "method": "meta-analysis of randomized controlled trials",
+      "derived_from": "computed",
+      "confidence": 0.9,
+      "confidence_basis": "explicit",
+      "confidence_rationale": "直接引文，含效应量与 95% CI；定位到摘要首页，样本量未在摘要中单独给出。",
+      "source_refs": ["doi:10.2337/dc11-1465"]
+    },
+    {
+      "id": "np-0003",
+      "claim": {
+        "text": "Metformin added to insulin therapy lowers HbA1c by 0.60% compared with insulin alone.",
+        "subject": {"label": "metformin", "type": "drug"},
+        "predicate": "decreases",
+        "object": {"label": "HbA1c", "type": "quantity", "value": 0.6, "unit": "%"},
+        "modality": "factual",
+        "negation": false,
+        "scope": "clinical",
+        "conditions": ["add-on to insulin therapy", "type 2 diabetes"]
+      },
+      "evidence": [
+        {
+          "source_ref": "doi:10.2337/dc11-1465",
+          "quote": "metformin added to insulin therapy lowered HbA1c by 0.60% (0.30–0.91; I2 = 79.8%) versus insulin only",
+          "location": {"page": 446, "section": "Abstract", "paragraph": null, "figure": null, "table": null, "equation": null, "field": null},
+          "method": "meta-analysis of randomized controlled trials (MEDLINE, EMBASE, Cochrane Library; 1950–June 2010)",
+          "statistics": {"effect_size": "-0.60%", "p_value": null, "confidence_interval": "95% CI 0.30–0.91", "sample_size": null},
+          "type": "direct",
+          "support": "supports",
+          "sufficiency": "sufficient"
+        }
+      ],
+      "method": "meta-analysis of randomized controlled trials",
+      "derived_from": "computed",
+      "confidence": 0.9,
+      "confidence_basis": "explicit",
+      "confidence_rationale": "直接引文，含效应量与 95% CI；定位到摘要首页，样本量未在摘要中单独给出。",
+      "source_refs": ["doi:10.2337/dc11-1465"]
+    }
+  ],
+  "issues": [],
+  "uncertainty": [
+    {
+      "nanopublication_id": "np-0002",
+      "aspect": "value",
+      "note": "样本量未在摘要中给出；完整样本量需回全文方法/结果节。",
+      "is_resolved": false
+    },
+    {
+      "nanopublication_id": "np-0003",
+      "aspect": "value",
+      "note": "样本量未在摘要中给出；完整样本量需回全文方法/结果节。",
+      "is_resolved": false
+    }
+  ],
+  "change_log": [
+    {"time": "2026-11-29T00:00:00Z", "action": "从摘要提取三条定量结论为原子主张", "reason": "演示拆得细、对得上、追得回"}
+  ]
+}
