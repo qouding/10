@@ -1,0 +1,161 @@
+{
+  "version": "1.1.0",
+  "note": "受控词表。所有枚举字段必须从这里取值；无合适项时用 'other' 并在对应 *_note 字段说明。",
+
+  "task_modes": [
+    {"id": "extract", "label": "断言抽取"},
+    {"id": "verify", "label": "证据核验"},
+    {"id": "merge", "label": "多来源合并"},
+    {"id": "answer", "label": "解析、翻译、问答或其他知识结构化"},
+    {"id": "other", "label": "其他"}
+  ],
+
+  "confidence_rubric": [
+    {"value": 0.9, "condition": "direct + sufficient + explicit/computed", "meaning": "证据片段直接、完整且来源定位明确"},
+    {"value": 0.75, "condition": "indirect + sufficient，或 direct + partial", "meaning": "需组合片段或少量限定信息不完整"},
+    {"value": 0.6, "condition": "indirect/inferred + partial，或存在可定位的非关键不确定项", "meaning": "需要组合或推理，或证据仅部分覆盖"},
+    {"value": 0.4, "condition": "证据冲突、OCR 关键内容不确定或推断链较长", "meaning": "结论可提出但必须显式保留不确定性"},
+    {"value": 0.2, "condition": "insufficient 或 assumed", "meaning": "材料未充分支持；不能据此声称命题成立"}
+  ],
+  "confidence_note": "confidence 仅表示本次断言—证据—来源对齐可靠性，不表示命题为真的概率，也不替代统计显著性。取档后在 confidence_rationale 写明具体依据。",
+
+  "predicates": [
+    {"id": "causes", "label": "导致", "definition": "主体直接引起客体（事件/状态）", "direction": "正向因果", "example": "吸烟 causes 肺癌"},
+    {"id": "inhibits", "label": "抑制", "definition": "主体降低客体活性/功能/表达", "direction": "负向调控", "example": "抑制剂 inhibits 酶活性"},
+    {"id": "activates", "label": "激活", "definition": "主体提高客体活性/功能/表达", "direction": "正向调控", "example": "配体 activates 受体"},
+    {"id": "increases", "label": "升高", "definition": "主体使客体的数量/水平/参数上升", "direction": "正向", "example": "剂量 increases 表达量"},
+    {"id": "decreases", "label": "降低", "definition": "主体使客体的数量/水平/参数下降", "direction": "负向", "example": "处理 decreases 存活率"},
+    {"id": "binds", "label": "结合", "definition": "主体与客体发生物理/化学结合", "direction": "双向", "example": "抗体 binds 抗原"},
+    {"id": "interacts_with", "label": "相互作用", "definition": "主体与客体存在相互作用（未指明方向）", "direction": "双向", "example": "蛋白A interacts_with 蛋白B"},
+    {"id": "regulates", "label": "调控", "definition": "主体调节客体（方向未指明）", "direction": "双向", "example": "基因 regulates 通路"},
+    {"id": "is_associated_with", "label": "相关联", "definition": "主体与客体存在统计关联", "direction": "双向", "example": "变异 is_associated_with 表型"},
+    {"id": "correlates_with", "label": "相关", "definition": "主体与客体呈数值相关", "direction": "双向", "example": "A correlates_with B"},
+    {"id": "expresses", "label": "表达", "definition": "细胞/组织表达某基因/蛋白", "direction": "正向", "example": "细胞 expresses 基因"},
+    {"id": "encodes", "label": "编码", "definition": "基因编码某蛋白/产物", "direction": "正向", "example": "基因 encodes 蛋白"},
+    {"id": "is_a", "label": "是一种", "definition": "主体是客体（类型/子类）", "direction": "分类", "example": "X is_a 酶"},
+    {"id": "part_of", "label": "是……的一部分", "definition": "主体是客体的组成部分", "direction": "组成", "example": "亚基 part_of 复合物"},
+    {"id": "has_property", "label": "具有性质", "definition": "主体具有某属性/性质", "direction": "属性", "example": "材料 has_property 导电性"},
+    {"id": "has_value", "label": "取值为", "definition": "主体某个量取特定数值", "direction": "数值", "example": "熔点 has_value 1064°C"},
+    {"id": "measures", "label": "测量", "definition": "主体（方法/指标）测量客体", "direction": "方法", "example": "ELISA measures 浓度"},
+    {"id": "improves", "label": "改善", "definition": "主体使客体表现/结果变好", "direction": "正向", "example": "疗法 improves 预后"},
+    {"id": "reduces", "label": "减少", "definition": "主体使客体（风险/负担/数量）减少", "direction": "负向", "example": "干预 reduces 风险"},
+    {"id": "predicts", "label": "预测", "definition": "主体可预测客体", "direction": "正向", "example": "标志物 predicts 结局"},
+    {"id": "is_equivalent_to", "label": "等价于", "definition": "主体与客体等价/同一", "direction": "等价", "example": "术语A is_equivalent_to 术语B"},
+    {"id": "derives_from", "label": "来源于", "definition": "主体由客体衍生/产生", "direction": "来源", "example": "结论 derives_from 实验"},
+    {"id": "compares_to", "label": "相对于", "definition": "主体相对于客体的比较关系", "direction": "比较", "example": "处理组 compares_to 对照组"},
+    {"id": "located_in", "label": "定位于", "definition": "主体位于客体（部位/区域）", "direction": "定位", "example": "蛋白 located_in 细胞核"},
+    {"id": "involved_in", "label": "参与", "definition": "主体参与客体（过程/通路）", "direction": "参与", "example": "基因 involved_in 代谢"},
+    {"id": "treats", "label": "治疗", "definition": "主体用于治疗客体（疾病）", "direction": "治疗", "example": "药物 treats 疾病"},
+    {"id": "prevents", "label": "预防", "definition": "主体预防客体（疾病/事件）", "direction": "预防", "example": "疫苗 prevents 感染"},
+    {"id": "diagnoses", "label": "诊断", "definition": "主体用于诊断客体（疾病）", "direction": "诊断", "example": "指标 diagnoses 疾病"},
+    {"id": "requires", "label": "需要", "definition": "主体的实现以客体为必要条件", "direction": "条件", "example": "反应 requires 催化剂"},
+    {"id": "other", "label": "其他", "definition": "以上均不适用，需在 relation_note 说明", "direction": "未知", "example": null}
+  ],
+
+  "modalities": [
+    {"id": "factual", "label": "事实陈述", "definition": "作为已确立事实陈述"},
+    {"id": "hypothesis", "label": "假设", "definition": "提出待验证的假设"},
+    {"id": "negative_result", "label": "负面结果", "definition": "报告未观察到预期效应或无显著差异"},
+    {"id": "recommendation", "label": "建议", "definition": "给出方法/实践建议"},
+    {"id": "opinion", "label": "观点", "definition": "作者主观判断或展望"}
+  ],
+
+  "scopes": [
+    {"id": "in_vitro", "label": "体外"},
+    {"id": "in_vivo", "label": "体内"},
+    {"id": "in_silico", "label": "计算模拟"},
+    {"id": "clinical", "label": "临床"},
+    {"id": "epidemiological", "label": "流行病学"},
+    {"id": "theoretical", "label": "理论推导"},
+    {"id": "general", "label": "一般性/不限定"},
+    {"id": "unspecified", "label": "未说明"}
+  ],
+
+  "evidence_types": [
+    {"id": "direct", "label": "直接证据", "definition": "原文明确陈述该断言"},
+    {"id": "indirect", "label": "间接证据", "definition": "原文支持，但需组合多句"},
+    {"id": "inferred", "label": "推论", "definition": "需跨句或跨材料推理"}
+  ],
+
+  "evidence_support": [
+    {"id": "supports", "label": "支持"},
+    {"id": "contradicts", "label": "矛盾"},
+    {"id": "neutral", "label": "中性"}
+  ],
+
+  "sufficiency": [
+    {"id": "sufficient", "label": "充分", "definition": "证据完整支撑断言"},
+    {"id": "partial", "label": "部分", "definition": "证据部分支撑"},
+    {"id": "insufficient", "label": "不足", "definition": "证据不足以支撑"},
+    {"id": "not_assessed", "label": "未评估"}
+  ],
+
+  "derived_from": [
+    {"id": "primary_result", "label": "原始实验结果"},
+    {"id": "author_claim", "label": "作者论断"},
+    {"id": "computed", "label": "由数据计算"},
+    {"id": "reviewed", "label": "综述转述"},
+    {"id": "reported", "label": "引用他人结果"}
+  ],
+
+  "confidence_basis": [
+    {"id": "explicit", "label": "原文明确"},
+    {"id": "computed", "label": "数据计算"},
+    {"id": "inferred", "label": "上下文推断"},
+    {"id": "assumed", "label": "无依据假设"}
+  ],
+
+  "source_types": [
+    {"id": "journal_article", "label": "期刊论文"},
+    {"id": "preprint", "label": "预印本"},
+    {"id": "dataset", "label": "数据集"},
+    {"id": "software", "label": "软件"},
+    {"id": "review", "label": "综述"},
+    {"id": "book_chapter", "label": "书章节"},
+    {"id": "clinical_guideline", "label": "临床指南"},
+    {"id": "other", "label": "其他"}
+  ],
+
+  "status": [
+    {"id": "success", "label": "成功"},
+    {"id": "partial", "label": "部分完成"},
+    {"id": "failed", "label": "失败"},
+    {"id": "stuck", "label": "受阻"},
+    {"id": "refused", "label": "拒答"}
+  ],
+
+  "entity_types": [
+    {"id": "gene", "label": "基因"},
+    {"id": "protein", "label": "蛋白质"},
+    {"id": "drug", "label": "药物/化合物"},
+    {"id": "disease", "label": "疾病"},
+    {"id": "cell", "label": "细胞"},
+    {"id": "tissue", "label": "组织"},
+    {"id": "organism", "label": "生物体"},
+    {"id": "process", "label": "生物/物理过程"},
+    {"id": "pathway", "label": "通路"},
+    {"id": "method", "label": "方法/技术"},
+    {"id": "material", "label": "材料"},
+    {"id": "quantity", "label": "物理量/参数"},
+    {"id": "phenomenon", "label": "现象"},
+    {"id": "other", "label": "其他"}
+  ],
+
+  "issue_types": [
+    {"id": "evidence_gap", "label": "证据缺口"},
+    {"id": "conflict", "label": "材料冲突"},
+    {"id": "missing_source", "label": "来源缺失"},
+    {"id": "overbroad_assertion", "label": "断言过宽"},
+    {"id": "subject_confusion", "label": "主体混淆"},
+    {"id": "relation_error", "label": "关系类型错误"},
+    {"id": "material_unavailable", "label": "材料不可用"},
+    {"id": "field_missing", "label": "字段缺失"},
+    {"id": "ocr_uncertainty", "label": "OCR 不确定"}
+  ],
+
+  "issue_severities": [
+    {"id": "critical", "label": "严重"},
+    {"id": "major", "label": "主要"},
+    {"id": "minor", "label": "次要"}
+  ]
+}
