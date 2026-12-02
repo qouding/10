@@ -1,0 +1,1232 @@
+{
+  "case_id": "example-0000-demo",
+  "status": "partial",
+  "status_reason": "示意输出：用于演示结构与字段用法，非任何正式案例的答案；部分断言证据为不足或冲突，属有意示例。",
+  "task": "extract",
+  "generated_at": "2026-01-01T00:00:00Z",
+  "nanopublications": [
+    {
+      "id": "np-0001",
+      "claim": {
+        "text": "Protein X inhibits the Y signaling pathway.",
+        "subject": {
+          "label": "protein X",
+          "type": "protein",
+          "iri": null
+        },
+        "predicate": "inhibits",
+        "relation_note": null,
+        "object": {
+          "label": "Y signaling pathway",
+          "type": "pathway",
+          "iri": null,
+          "value": null,
+          "unit": null
+        },
+        "modality": "factual",
+        "negation": false,
+        "scope": "in_vitro",
+        "conditions": [
+          "HEK293 cells",
+          "1 μM treatment"
+        ],
+        "value_disagreement": null
+      },
+      "evidence": [
+        {
+          "quote": "Treatment with 1 μM protein X reduced Y-pathway reporter activity to 42% of control.",
+          "location": {
+            "page": 3,
+            "section": "Results",
+            "paragraph": 2,
+            "figure": "Figure 2A",
+            "table": null,
+            "equation": null
+          },
+          "type": "direct",
+          "support": "supports",
+          "sufficiency": "sufficient",
+          "source_ref": "synthetic:primary",
+          "method": "dual-luciferase reporter assay",
+          "statistics": {
+            "effect_size": "42% of control",
+            "p_value": null,
+            "confidence_interval": null,
+            "sample_size": "n=3"
+          }
+        }
+      ],
+      "method": "dual-luciferase reporter assay",
+      "derived_from": "primary_result",
+      "confidence": 0.9,
+      "confidence_basis": "explicit",
+      "confidence_rationale": "合成示例：按证据类型、充分度和冲突情况取 0.9 档；该值不表示命题为真的概率。",
+      "source_refs": [
+        "synthetic:primary"
+      ]
+    },
+    {
+      "id": "np-0002",
+      "claim": {
+        "text": "Protein X decreases cell proliferation.",
+        "subject": {
+          "label": "protein X",
+          "type": "protein",
+          "iri": null
+        },
+        "predicate": "decreases",
+        "relation_note": null,
+        "object": {
+          "label": "cell proliferation",
+          "type": "process",
+          "iri": null,
+          "value": null,
+          "unit": null
+        },
+        "modality": "factual",
+        "negation": false,
+        "scope": "in_vitro",
+        "conditions": [
+          "HeLa cells",
+          "48 h"
+        ],
+        "value_disagreement": null
+      },
+      "evidence": [
+        {
+          "quote": "Proliferation of HeLa cells fell by 35% after 48 h of protein X exposure (p<0.01).",
+          "location": {
+            "page": 3,
+            "section": "Results",
+            "paragraph": 3,
+            "figure": null,
+            "table": "Table 1",
+            "equation": null
+          },
+          "type": "direct",
+          "support": "supports",
+          "sufficiency": "sufficient",
+          "source_ref": "synthetic:primary",
+          "method": "cell proliferation assay",
+          "statistics": {
+            "effect_size": "-35%",
+            "p_value": "p<0.01",
+            "confidence_interval": null,
+            "sample_size": null
+          }
+        }
+      ],
+      "method": "cell proliferation assay",
+      "derived_from": "primary_result",
+      "confidence": 0.9,
+      "confidence_basis": "explicit",
+      "confidence_rationale": "合成示例：按证据类型、充分度和冲突情况取 0.9 档；该值不表示命题为真的概率。",
+      "source_refs": [
+        "synthetic:primary"
+      ]
+    },
+    {
+      "id": "np-0003",
+      "claim": {
+        "text": "Protein X binds to protein Z.",
+        "subject": {
+          "label": "protein X",
+          "type": "protein",
+          "iri": null
+        },
+        "predicate": "binds",
+        "relation_note": null,
+        "object": {
+          "label": "protein Z",
+          "type": "protein",
+          "iri": null,
+          "value": null,
+          "unit": null
+        },
+        "modality": "factual",
+        "negation": false,
+        "scope": "in_vitro",
+        "conditions": [
+          "co-immunoprecipitation"
+        ],
+        "value_disagreement": null
+      },
+      "evidence": [
+        {
+          "quote": "Co-immunoprecipitation showed a physical interaction between protein X and protein Z.",
+          "location": {
+            "page": 4,
+            "section": "Results",
+            "paragraph": 1,
+            "figure": "Figure 3B",
+            "table": null,
+            "equation": null
+          },
+          "type": "direct",
+          "support": "supports",
+          "sufficiency": "sufficient",
+          "source_ref": "synthetic:primary"
+        }
+      ],
+      "method": null,
+      "derived_from": "primary_result",
+      "confidence": 0.9,
+      "confidence_basis": "explicit",
+      "confidence_rationale": "合成示例：按证据类型、充分度和冲突情况取 0.9 档；该值不表示命题为真的概率。",
+      "source_refs": [
+        "synthetic:primary"
+      ]
+    },
+    {
+      "id": "np-0004",
+      "claim": {
+        "text": "Elevated protein X level is associated with increased risk of disease Y.",
+        "subject": {
+          "label": "protein X level",
+          "type": "quantity",
+          "iri": null
+        },
+        "predicate": "is_associated_with",
+        "relation_note": null,
+        "object": {
+          "label": "disease Y risk",
+          "type": "phenomenon",
+          "iri": null,
+          "value": null,
+          "unit": null
+        },
+        "modality": "factual",
+        "negation": false,
+        "scope": "clinical",
+        "conditions": [
+          "n = 320 cohort"
+        ],
+        "value_disagreement": null
+      },
+      "evidence": [
+        {
+          "quote": "In a 320-patient cohort, higher serum protein X was associated with greater disease Y risk (OR 2.1, 95% CI 1.4-3.0).",
+          "location": {
+            "page": 6,
+            "section": "Results",
+            "paragraph": 5,
+            "figure": "Figure 5A",
+            "table": null,
+            "equation": null
+          },
+          "type": "direct",
+          "support": "supports",
+          "sufficiency": "sufficient",
+          "source_ref": "synthetic:primary"
+        }
+      ],
+      "method": null,
+      "derived_from": "primary_result",
+      "confidence": 0.9,
+      "confidence_basis": "explicit",
+      "confidence_rationale": "合成示例：按证据类型、充分度和冲突情况取 0.9 档；该值不表示命题为真的概率。",
+      "source_refs": [
+        "synthetic:primary"
+      ]
+    },
+    {
+      "id": "np-0005",
+      "claim": {
+        "text": "Protein X expression correlates with disease Y severity.",
+        "subject": {
+          "label": "protein X expression",
+          "type": "quantity",
+          "iri": null
+        },
+        "predicate": "correlates_with",
+        "relation_note": null,
+        "object": {
+          "label": "disease Y severity",
+          "type": "phenomenon",
+          "iri": null,
+          "value": null,
+          "unit": null
+        },
+        "modality": "factual",
+        "negation": false,
+        "scope": "clinical",
+        "conditions": [
+          "Spearman r = 0.61"
+        ],
+        "value_disagreement": null
+      },
+      "evidence": [
+        {
+          "quote": "Protein X expression showed a moderate positive correlation with symptom severity (Spearman r=0.61).",
+          "location": {
+            "page": 6,
+            "section": "Results",
+            "paragraph": 6,
+            "figure": "Figure 5B",
+            "table": null,
+            "equation": null
+          },
+          "type": "direct",
+          "support": "supports",
+          "sufficiency": "sufficient",
+          "source_ref": "synthetic:primary"
+        }
+      ],
+      "method": null,
+      "derived_from": "primary_result",
+      "confidence": 0.9,
+      "confidence_basis": "explicit",
+      "confidence_rationale": "合成示例：按证据类型、充分度和冲突情况取 0.9 档；该值不表示命题为真的概率。",
+      "source_refs": [
+        "synthetic:primary"
+      ]
+    },
+    {
+      "id": "np-0006",
+      "claim": {
+        "text": "Gene X encodes protein X.",
+        "subject": {
+          "label": "gene X",
+          "type": "gene",
+          "iri": null
+        },
+        "predicate": "encodes",
+        "relation_note": null,
+        "object": {
+          "label": "protein X",
+          "type": "protein",
+          "iri": null,
+          "value": null,
+          "unit": null
+        },
+        "modality": "factual",
+        "negation": false,
+        "scope": "general",
+        "conditions": null,
+        "value_disagreement": null
+      },
+      "evidence": [
+        {
+          "quote": "The X gene encodes the X protein.",
+          "location": {
+            "page": 2,
+            "section": "Introduction",
+            "paragraph": 2,
+            "figure": null,
+            "table": null,
+            "equation": null
+          },
+          "type": "direct",
+          "support": "supports",
+          "sufficiency": "sufficient",
+          "source_ref": "synthetic:primary"
+        }
+      ],
+      "method": null,
+      "derived_from": "author_claim",
+      "confidence": 0.9,
+      "confidence_basis": "explicit",
+      "confidence_rationale": "合成示例：按证据类型、充分度和冲突情况取 0.9 档；该值不表示命题为真的概率。",
+      "source_refs": [
+        "synthetic:primary"
+      ]
+    },
+    {
+      "id": "np-0007",
+      "claim": {
+        "text": "Drug D inhibits protein X activity.",
+        "subject": {
+          "label": "drug D",
+          "type": "drug",
+          "iri": null
+        },
+        "predicate": "inhibits",
+        "relation_note": null,
+        "object": {
+          "label": "protein X activity",
+          "type": "process",
+          "iri": null,
+          "value": null,
+          "unit": null
+        },
+        "modality": "hypothesis",
+        "negation": false,
+        "scope": "in_vitro",
+        "conditions": [
+          "predicted from docking"
+        ],
+        "value_disagreement": null
+      },
+      "evidence": [
+        {
+          "quote": "Molecular docking suggests drug D may occupy the active site of protein X.",
+          "location": {
+            "page": 8,
+            "section": "Discussion",
+            "paragraph": 3,
+            "figure": "Figure 7",
+            "table": null,
+            "equation": null
+          },
+          "type": "inferred",
+          "support": "supports",
+          "sufficiency": "partial",
+          "source_ref": "synthetic:primary"
+        }
+      ],
+      "method": null,
+      "derived_from": "author_claim",
+      "confidence": 0.6,
+      "confidence_basis": "inferred",
+      "confidence_rationale": "合成示例：按证据类型、充分度和冲突情况取 0.6 档；该值不表示命题为真的概率。",
+      "source_refs": [
+        "synthetic:primary"
+      ]
+    },
+    {
+      "id": "np-0008",
+      "claim": {
+        "text": "Protein X activates transcription factor T.",
+        "subject": {
+          "label": "protein X",
+          "type": "protein",
+          "iri": null
+        },
+        "predicate": "activates",
+        "relation_note": null,
+        "object": {
+          "label": "transcription factor T",
+          "type": "protein",
+          "iri": null,
+          "value": null,
+          "unit": null
+        },
+        "modality": "factual",
+        "negation": false,
+        "scope": "in_vitro",
+        "conditions": [
+          "reporter assay"
+        ],
+        "value_disagreement": null
+      },
+      "evidence": [
+        {
+          "quote": "A luciferase reporter for factor T was strongly induced by protein X transfection.",
+          "location": {
+            "page": 4,
+            "section": "Results",
+            "paragraph": 4,
+            "figure": "Figure 3D",
+            "table": null,
+            "equation": null
+          },
+          "type": "indirect",
+          "support": "supports",
+          "sufficiency": "sufficient",
+          "source_ref": "synthetic:primary"
+        }
+      ],
+      "method": null,
+      "derived_from": "primary_result",
+      "confidence": 0.75,
+      "confidence_basis": "explicit",
+      "confidence_rationale": "合成示例：按证据类型、充分度和冲突情况取 0.75 档；该值不表示命题为真的概率。",
+      "source_refs": [
+        "synthetic:primary"
+      ]
+    },
+    {
+      "id": "np-0009",
+      "claim": {
+        "text": "Protein X treatment improves survival in a mouse model of disease Y.",
+        "subject": {
+          "label": "protein X",
+          "type": "protein",
+          "iri": null
+        },
+        "predicate": "improves",
+        "relation_note": null,
+        "object": {
+          "label": "survival",
+          "type": "process",
+          "iri": null,
+          "value": null,
+          "unit": null
+        },
+        "modality": "factual",
+        "negation": false,
+        "scope": "in_vivo",
+        "conditions": [
+          "C57BL/6 mice",
+          "10 mg/kg",
+          "30 days"
+        ],
+        "value_disagreement": null
+      },
+      "evidence": [
+        {
+          "quote": "Protein X (10 mg/kg) extended median survival from 21 to 34 days in the disease Y mouse model.",
+          "location": {
+            "page": 7,
+            "section": "Results",
+            "paragraph": 2,
+            "figure": "Figure 6A",
+            "table": null,
+            "equation": null
+          },
+          "type": "direct",
+          "support": "supports",
+          "sufficiency": "sufficient",
+          "source_ref": "synthetic:primary"
+        }
+      ],
+      "method": null,
+      "derived_from": "primary_result",
+      "confidence": 0.9,
+      "confidence_basis": "explicit",
+      "confidence_rationale": "合成示例：按证据类型、充分度和冲突情况取 0.9 档；该值不表示命题为真的概率。",
+      "source_refs": [
+        "synthetic:primary"
+      ]
+    },
+    {
+      "id": "np-0010",
+      "claim": {
+        "text": "Protein X prevents the onset of disease Y in humans.",
+        "subject": {
+          "label": "protein X",
+          "type": "protein",
+          "iri": null
+        },
+        "predicate": "prevents",
+        "relation_note": null,
+        "object": {
+          "label": "disease Y onset",
+          "type": "process",
+          "iri": null,
+          "value": null,
+          "unit": null
+        },
+        "modality": "hypothesis",
+        "negation": false,
+        "scope": "clinical",
+        "conditions": null,
+        "value_disagreement": null
+      },
+      "evidence": [
+        {
+          "quote": "Whether protein X can prevent disease Y in humans remains to be tested.",
+          "location": {
+            "page": 9,
+            "section": "Discussion",
+            "paragraph": 1,
+            "figure": null,
+            "table": null,
+            "equation": null
+          },
+          "type": "inferred",
+          "support": "neutral",
+          "sufficiency": "insufficient",
+          "source_ref": "synthetic:primary"
+        }
+      ],
+      "method": null,
+      "derived_from": "author_claim",
+      "confidence": 0.2,
+      "confidence_basis": "assumed",
+      "confidence_rationale": "合成示例：按证据类型、充分度和冲突情况取 0.2 档；该值不表示命题为真的概率。",
+      "source_refs": [
+        "synthetic:primary"
+      ]
+    },
+    {
+      "id": "np-0011",
+      "claim": {
+        "text": "No statistically significant association between protein X level and all-cause mortality was observed in this cohort.",
+        "subject": {
+          "label": "protein X level",
+          "type": "quantity",
+          "iri": null
+        },
+        "predicate": "is_associated_with",
+        "relation_note": null,
+        "object": {
+          "label": "all-cause mortality",
+          "type": "process",
+          "iri": null,
+          "value": null,
+          "unit": null
+        },
+        "modality": "negative_result",
+        "negation": true,
+        "scope": "clinical",
+        "conditions": [
+          "n = 320",
+          "follow-up 24 months"
+        ],
+        "value_disagreement": null
+      },
+      "evidence": [
+        {
+          "quote": "Protein X level was not significantly associated with all-cause mortality (HR 1.1, p=0.4).",
+          "location": {
+            "page": 6,
+            "section": "Results",
+            "paragraph": 7,
+            "figure": null,
+            "table": "Table 2",
+            "equation": null
+          },
+          "type": "direct",
+          "support": "supports",
+          "sufficiency": "sufficient",
+          "source_ref": "synthetic:primary"
+        }
+      ],
+      "method": null,
+      "derived_from": "primary_result",
+      "confidence": 0.9,
+      "confidence_basis": "explicit",
+      "confidence_rationale": "合成示例：按证据类型、充分度和冲突情况取 0.9 档；该值不表示命题为真的概率。",
+      "source_refs": [
+        "synthetic:primary"
+      ]
+    },
+    {
+      "id": "np-0012",
+      "claim": {
+        "text": "Protein X increases inflammation in vivo.",
+        "subject": {
+          "label": "protein X",
+          "type": "protein",
+          "iri": null
+        },
+        "predicate": "increases",
+        "relation_note": null,
+        "object": {
+          "label": "inflammation",
+          "type": "process",
+          "iri": null,
+          "value": null,
+          "unit": null
+        },
+        "modality": "factual",
+        "negation": false,
+        "scope": "in_vivo",
+        "conditions": [
+          "mouse model",
+          "IL-6 up 2.3-fold"
+        ],
+        "value_disagreement": null
+      },
+      "evidence": [
+        {
+          "quote": "Protein X-injected mice showed elevated IL-6 (2.3-fold) and TNF-α (1.9-fold).",
+          "location": {
+            "page": 5,
+            "section": "Results",
+            "paragraph": 3,
+            "figure": "Figure 4C",
+            "table": null,
+            "equation": null
+          },
+          "type": "direct",
+          "support": "supports",
+          "sufficiency": "sufficient",
+          "source_ref": "synthetic:primary"
+        }
+      ],
+      "method": null,
+      "derived_from": "primary_result",
+      "confidence": 0.9,
+      "confidence_basis": "explicit",
+      "confidence_rationale": "合成示例：按证据类型、充分度和冲突情况取 0.9 档；该值不表示命题为真的概率。",
+      "source_refs": [
+        "synthetic:primary"
+      ]
+    },
+    {
+      "id": "np-0013",
+      "claim": {
+        "text": "Protein X is a candidate biomarker for disease Y.",
+        "subject": {
+          "label": "protein X",
+          "type": "protein",
+          "iri": null
+        },
+        "predicate": "is_a",
+        "relation_note": null,
+        "object": {
+          "label": "biomarker",
+          "type": "other",
+          "iri": null,
+          "value": null,
+          "unit": null
+        },
+        "modality": "hypothesis",
+        "negation": false,
+        "scope": "clinical",
+        "conditions": null,
+        "value_disagreement": null
+      },
+      "evidence": [
+        {
+          "quote": "These data position protein X as a candidate biomarker for disease Y.",
+          "location": {
+            "page": 9,
+            "section": "Discussion",
+            "paragraph": 4,
+            "figure": null,
+            "table": null,
+            "equation": null
+          },
+          "type": "direct",
+          "support": "supports",
+          "sufficiency": "partial",
+          "source_ref": "synthetic:primary"
+        }
+      ],
+      "method": null,
+      "derived_from": "author_claim",
+      "confidence": 0.75,
+      "confidence_basis": "explicit",
+      "confidence_rationale": "合成示例：按证据类型、充分度和冲突情况取 0.75 档；该值不表示命题为真的概率。",
+      "source_refs": [
+        "synthetic:primary"
+      ]
+    },
+    {
+      "id": "np-0014",
+      "claim": {
+        "text": "Protein X localizes to the nucleus.",
+        "subject": {
+          "label": "protein X",
+          "type": "protein",
+          "iri": null
+        },
+        "predicate": "located_in",
+        "relation_note": null,
+        "object": {
+          "label": "nucleus",
+          "type": "other",
+          "iri": null,
+          "value": null,
+          "unit": null
+        },
+        "modality": "factual",
+        "negation": false,
+        "scope": "in_vitro",
+        "conditions": [
+          "immunofluorescence"
+        ],
+        "value_disagreement": null
+      },
+      "evidence": [
+        {
+          "quote": "Immunofluorescence localized protein X predominantly to the nucleus.",
+          "location": {
+            "page": 4,
+            "section": "Results",
+            "paragraph": 5,
+            "figure": "Figure 3E",
+            "table": null,
+            "equation": null
+          },
+          "type": "direct",
+          "support": "supports",
+          "sufficiency": "sufficient",
+          "source_ref": "synthetic:primary"
+        }
+      ],
+      "method": null,
+      "derived_from": "primary_result",
+      "confidence": 0.9,
+      "confidence_basis": "explicit",
+      "confidence_rationale": "合成示例：按证据类型、充分度和冲突情况取 0.9 档；该值不表示命题为真的概率。",
+      "source_refs": [
+        "synthetic:primary"
+      ]
+    },
+    {
+      "id": "np-0015",
+      "claim": {
+        "text": "Protein X is involved in apoptosis.",
+        "subject": {
+          "label": "protein X",
+          "type": "protein",
+          "iri": null
+        },
+        "predicate": "involved_in",
+        "relation_note": null,
+        "object": {
+          "label": "apoptosis",
+          "type": "process",
+          "iri": null,
+          "value": null,
+          "unit": null
+        },
+        "modality": "factual",
+        "negation": false,
+        "scope": "in_vitro",
+        "conditions": [
+          "caspase-3 activation"
+        ],
+        "value_disagreement": null
+      },
+      "evidence": [
+        {
+          "quote": "Protein X depletion reduced caspase-3 cleavage, suggesting a role in apoptosis.",
+          "location": {
+            "page": 5,
+            "section": "Results",
+            "paragraph": 1,
+            "figure": "Figure 4A",
+            "table": null,
+            "equation": null
+          },
+          "type": "indirect",
+          "support": "supports",
+          "sufficiency": "partial",
+          "source_ref": "synthetic:primary"
+        }
+      ],
+      "method": null,
+      "derived_from": "primary_result",
+      "confidence": 0.6,
+      "confidence_basis": "inferred",
+      "confidence_rationale": "合成示例：按证据类型、充分度和冲突情况取 0.6 档；该值不表示命题为真的概率。",
+      "source_refs": [
+        "synthetic:primary"
+      ]
+    },
+    {
+      "id": "np-0016",
+      "claim": {
+        "text": "ELISA measures serum protein X concentration.",
+        "subject": {
+          "label": "ELISA",
+          "type": "method",
+          "iri": null
+        },
+        "predicate": "measures",
+        "relation_note": null,
+        "object": {
+          "label": "serum protein X concentration",
+          "type": "quantity",
+          "iri": null,
+          "value": null,
+          "unit": "ng/mL"
+        },
+        "modality": "factual",
+        "negation": false,
+        "scope": "clinical",
+        "conditions": [
+          "sandwich ELISA"
+        ],
+        "value_disagreement": null
+      },
+      "evidence": [
+        {
+          "quote": "Serum protein X was quantified by sandwich ELISA.",
+          "location": {
+            "page": 2,
+            "section": "Methods",
+            "paragraph": 4,
+            "figure": null,
+            "table": null,
+            "equation": null
+          },
+          "type": "direct",
+          "support": "supports",
+          "sufficiency": "sufficient",
+          "source_ref": "synthetic:primary"
+        }
+      ],
+      "method": null,
+      "derived_from": "author_claim",
+      "confidence": 0.9,
+      "confidence_basis": "explicit",
+      "confidence_rationale": "合成示例：按证据类型、充分度和冲突情况取 0.9 档；该值不表示命题为真的概率。",
+      "source_refs": [
+        "synthetic:primary"
+      ]
+    },
+    {
+      "id": "np-0017",
+      "claim": {
+        "text": "Protein X expression is elevated in disease Y tissue.",
+        "subject": {
+          "label": "protein X expression",
+          "type": "quantity",
+          "iri": null
+        },
+        "predicate": "increases",
+        "relation_note": null,
+        "object": {
+          "label": "expression",
+          "type": "quantity",
+          "iri": null,
+          "value": null,
+          "unit": "fold-change"
+        },
+        "modality": "factual",
+        "negation": false,
+        "scope": "clinical",
+        "conditions": [
+          "tissue samples"
+        ],
+        "value_disagreement": [
+          "This study: 2.3-fold (n=20)",
+          "Prior study A: 1.8-fold (n=40)",
+          "Prior study B: 3.1-fold (n=12)"
+        ]
+      },
+      "evidence": [
+        {
+          "quote": "Protein X was elevated 2.3-fold in disease Y tissue versus control.",
+          "location": {
+            "page": 6,
+            "section": "Results",
+            "paragraph": 1,
+            "figure": "Figure 5C",
+            "table": null,
+            "equation": null
+          },
+          "type": "direct",
+          "support": "supports",
+          "sufficiency": "sufficient",
+          "source_ref": "synthetic:primary"
+        },
+        {
+          "source_ref": "synthetic:prior-a",
+          "quote": "Prior study A reported a 1.8-fold elevation (n=40).",
+          "location": {
+            "page": 4,
+            "section": "Results",
+            "paragraph": 2,
+            "figure": null,
+            "table": null,
+            "equation": null
+          },
+          "type": "direct",
+          "support": "supports",
+          "sufficiency": "partial"
+        },
+        {
+          "source_ref": "synthetic:prior-b",
+          "quote": "Prior study B reported a 3.1-fold elevation (n=12).",
+          "location": {
+            "page": 5,
+            "section": "Results",
+            "paragraph": 1,
+            "figure": null,
+            "table": null,
+            "equation": null
+          },
+          "type": "direct",
+          "support": "supports",
+          "sufficiency": "partial"
+        }
+      ],
+      "method": null,
+      "derived_from": "primary_result",
+      "confidence": 0.4,
+      "confidence_basis": "explicit",
+      "confidence_rationale": "合成示例：按证据类型、充分度和冲突情况取 0.4 档；该值不表示命题为真的概率。",
+      "source_refs": [
+        "synthetic:primary",
+        "synthetic:prior-a",
+        "synthetic:prior-b"
+      ]
+    },
+    {
+      "id": "np-0018",
+      "claim": {
+        "text": "Larger prospective cohort studies should validate the biomarker utility of protein X.",
+        "subject": {
+          "label": "prospective cohort studies",
+          "type": "method",
+          "iri": null
+        },
+        "predicate": "other",
+        "relation_note": "建议类关系：应当验证",
+        "object": {
+          "label": "biomarker utility of protein X",
+          "type": "phenomenon",
+          "iri": null,
+          "value": null,
+          "unit": null
+        },
+        "modality": "recommendation",
+        "negation": false,
+        "scope": "clinical",
+        "conditions": null,
+        "value_disagreement": null
+      },
+      "evidence": [
+        {
+          "quote": "Larger prospective studies are warranted to validate protein X as a biomarker.",
+          "location": {
+            "page": 9,
+            "section": "Discussion",
+            "paragraph": 6,
+            "figure": null,
+            "table": null,
+            "equation": null
+          },
+          "type": "direct",
+          "support": "supports",
+          "sufficiency": "partial",
+          "source_ref": "synthetic:primary"
+        }
+      ],
+      "method": null,
+      "derived_from": "author_claim",
+      "confidence": 0.75,
+      "confidence_basis": "explicit",
+      "confidence_rationale": "合成示例：按证据类型、充分度和冲突情况取 0.75 档；该值不表示命题为真的概率。",
+      "source_refs": [
+        "synthetic:primary"
+      ]
+    },
+    {
+      "id": "np-0019",
+      "claim": {
+        "text": "Protein X promotes disease Y progression.",
+        "subject": {
+          "label": "protein X",
+          "type": "protein",
+          "iri": null
+        },
+        "predicate": "increases",
+        "relation_note": null,
+        "object": {
+          "label": "disease Y progression",
+          "type": "process",
+          "iri": null,
+          "value": null,
+          "unit": null
+        },
+        "modality": "factual",
+        "negation": false,
+        "scope": "general",
+        "conditions": null,
+        "value_disagreement": null
+      },
+      "evidence": [
+        {
+          "quote": "An earlier report concluded that protein X is dispensable for disease Y progression.",
+          "location": {
+            "page": 8,
+            "section": "Discussion",
+            "paragraph": 5,
+            "figure": null,
+            "table": null,
+            "equation": null
+          },
+          "type": "indirect",
+          "support": "contradicts",
+          "sufficiency": "partial",
+          "source_ref": "synthetic:contradicting"
+        }
+      ],
+      "method": null,
+      "derived_from": "reported",
+      "confidence": 0.4,
+      "confidence_basis": "inferred",
+      "confidence_rationale": "合成示例：按证据类型、充分度和冲突情况取 0.4 档；该值不表示命题为真的概率。",
+      "source_refs": [
+        "synthetic:primary",
+        "synthetic:contradicting"
+      ]
+    },
+    {
+      "id": "np-0020",
+      "claim": {
+        "text": "Protein X suppresses tumor growth across all cancer types.",
+        "subject": {
+          "label": "protein X",
+          "type": "protein",
+          "iri": null
+        },
+        "predicate": "reduces",
+        "relation_note": null,
+        "object": {
+          "label": "tumor growth",
+          "type": "process",
+          "iri": null,
+          "value": null,
+          "unit": null
+        },
+        "modality": "hypothesis",
+        "negation": false,
+        "scope": "general",
+        "conditions": [
+          "all cancer types"
+        ],
+        "value_disagreement": null
+      },
+      "evidence": [
+        {
+          "quote": "Protein X reduced tumor volume in a single xenograft model.",
+          "location": {
+            "page": 7,
+            "section": "Results",
+            "paragraph": 5,
+            "figure": "Figure 6C",
+            "table": null,
+            "equation": null
+          },
+          "type": "indirect",
+          "support": "supports",
+          "sufficiency": "insufficient",
+          "source_ref": "synthetic:primary"
+        }
+      ],
+      "method": null,
+      "derived_from": "author_claim",
+      "confidence": 0.2,
+      "confidence_basis": "assumed",
+      "confidence_rationale": "合成示例：按证据类型、充分度和冲突情况取 0.2 档；该值不表示命题为真的概率。",
+      "source_refs": [
+        "synthetic:primary"
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "id": "issue-0001",
+      "type": "evidence_gap",
+      "nanopublication_id": "np-0010",
+      "severity": "major",
+      "description": "断言将小鼠有效结果外推为人体预防，但原文无人类预防数据。",
+      "suggested_action": "补充人体随机对照试验或降级为 hypothesis 并缩小 scope。"
+    },
+    {
+      "id": "issue-0002",
+      "type": "overbroad_assertion",
+      "nanopublication_id": "np-0020",
+      "severity": "major",
+      "description": "断言过度推广至所有癌种，证据仅来自单一异种移植模型。",
+      "suggested_action": "将 scope 改为 in_vivo 并限定癌种，或补充多癌种数据。"
+    },
+    {
+      "id": "issue-0003",
+      "type": "conflict",
+      "nanopublication_id": "np-0019",
+      "severity": "minor",
+      "description": "本材料主张 protein X 促进疾病进展，与所引早前报告结论相反。",
+      "suggested_action": "核对两来源的方法与样本差异，保留双方结论并说明分歧原因。"
+    },
+    {
+      "id": "issue-0004",
+      "type": "evidence_gap",
+      "nanopublication_id": "np-0020",
+      "severity": "major",
+      "description": "断言称抑制所有癌种肿瘤生长，但证据仅为单一异种移植模型，无多癌种数据。",
+      "suggested_action": "补充多癌种实验，或将断言限定到该模型与癌种。"
+    },
+    {
+      "id": "issue-0005",
+      "type": "conflict",
+      "nanopublication_id": "np-0017",
+      "severity": "minor",
+      "description": "三个合成来源的升高倍数不一致。",
+      "suggested_action": "核对样本量、测量方法与单位后分别保留，不取平均。"
+    },
+    {
+      "id": "issue-0006",
+      "type": "evidence_gap",
+      "nanopublication_id": "np-0019",
+      "severity": "major",
+      "description": "示例断言只有相反结论的证据，没有促进疾病进展的支持证据。",
+      "suggested_action": "补充支持该方向的可定位证据，或标为未获材料支持。"
+    }
+  ],
+  "uncertainty": [
+    {
+      "nanopublication_id": "np-0010",
+      "aspect": "evidence",
+      "note": "人体预防效果无直接证据，为假设性外推。",
+      "is_resolved": false
+    },
+    {
+      "nanopublication_id": "np-0017",
+      "aspect": "value",
+      "note": "三来源倍数（1.8/2.3/3.1）不一致，可能与样本量和方法有关。",
+      "is_resolved": false
+    },
+    {
+      "nanopublication_id": "np-0020",
+      "aspect": "evidence",
+      "note": "单一模型外推至所有癌种，证据不足，置信度为无依据假设。",
+      "is_resolved": false
+    }
+  ],
+  "change_log": [
+    {
+      "time": "2026-01-01T00:00:00Z",
+      "action": "示例操作：从合成示例材料抽取 20 条断言并绑定证据。",
+      "reason": null
+    },
+    {
+      "time": "2026-01-01T00:00:00Z",
+      "action": "示例操作：将多来源结论合并为 np-0017，保留三方数值差异。",
+      "reason": "主体/关系/客体一致，属同一结论。"
+    }
+  ],
+  "sources": [
+    {
+      "id": "synthetic:primary",
+      "type": "journal_article",
+      "title": "Functional characterization of protein X in disease Y (synthetic example)",
+      "authors": [
+        "Synthetic Author A",
+        "Synthetic Author B",
+        "Synthetic Author C"
+      ],
+      "year": 2025,
+      "venue": null,
+      "doi": null,
+      "url": null,
+      "version": "synthetic-v1",
+      "path": null
+    },
+    {
+      "id": "synthetic:prior-a",
+      "type": "journal_article",
+      "title": "Synthetic prior study A",
+      "authors": [],
+      "year": null,
+      "venue": null,
+      "doi": null,
+      "url": null,
+      "version": null,
+      "path": null
+    },
+    {
+      "id": "synthetic:prior-b",
+      "type": "journal_article",
+      "title": "Synthetic prior study B",
+      "authors": [],
+      "year": null,
+      "venue": null,
+      "doi": null,
+      "url": null,
+      "version": null,
+      "path": null
+    },
+    {
+      "id": "synthetic:contradicting",
+      "type": "journal_article",
+      "title": "Synthetic contradicting report",
+      "authors": [],
+      "year": null,
+      "venue": null,
+      "doi": null,
+      "url": null,
+      "version": null,
+      "path": null
+    }
+  ]
+}
